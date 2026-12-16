@@ -15,3 +15,5 @@ Beta 0.4: Inventário > Equipamentos & modificadores. Valores negativos e positi
 Beta 0.5: Inventário > abrir item > Editar habilidade. Adicione parcelas de dados por tipo, vinculadas ao ataque registrado ou a fórmulas próprias. A migração adiciona o arremesso da Lança Primordial quando ainda não existe; confira o ataque registrado.
 
 Beta 0.6: Inventário > Armaduras > Adicionar Estrela Derretida. Equipe manualmente. O modelo da armadura é público, os dados do personagem não. Na batalha marque dano mágico quando aplicável; registre manualmente magia próxima, tipo e distância. A adaptação padrão é ao primeiro tipo que completar cinco ocorrências consecutivas; reinicialização manual.
+
+Beta 0.6.1: uma adaptação por armadura; edição manual de progresso sem perda de PV; defesas mágicas integradas à lista de resistências; layout mobile com atributos em duas colunas e espaçamento entre cartões. Dados antigos com múltiplas adaptações mantêm a primeira. Preserve o endereço e exporte backup antes de publicar.
