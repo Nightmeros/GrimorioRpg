@@ -1,0 +1,11 @@
+GRIMÓRIO BETA 0.1
+Publique apenas o conteúdo da pasta site no GitHub Pages. Preserve o mesmo endereço ao atualizar. A ficha inicial pública está em branco. Importe o backup pessoal apenas no navegador, uma única vez, se necessário; nunca publique esse JSON.
+No Android, abra o endereço HTTPS e escolha Instalar aplicativo/Adicionar à tela inicial. No iOS, use Safari > Compartilhar > Adicionar à Tela de Início.
+Dados locais: localStorage e cópia dos personagens em IndexedDB. Não há sincronização em nuvem. Exporte backups. A versão local HTML é independente do endereço hospedado.
+Regras de referência: D&D 5e 2014 (https://www.dndbeyond.com/sources/dnd/basic-rules-2014/classes). Catálogo parcial, descrições resumidas próprias, regras de campanha personalizáveis. Não é um produto oficial.
+Testes de navegador e instalação real em Android/iOS pendentes.
+
+Beta 0.2: Classes, Patrulheiro, Feiticeiro, multiclasses e homebrew. Publique somente site/. Mantenha o mesmo endereço para preservar dados; exporte um backup antes da atualização.
+Regras de progressão: D&D 5e 2014, SRD 5.1 (https://www.dndbeyond.com/sources/dnd/basic-rules-2014/classes). Catálogo parcial, descrições complementáveis pelo jogador.
+
+Beta 0.3: Mais > Subclasses ou Classes > Gerenciar poderes. Selecione o modelo Odisseia; cada poder pode ser editado. Magias desbloqueadas podem ser adicionadas ao livro. Preserve o mesmo endereço e exporte um backup antes de atualizar.
