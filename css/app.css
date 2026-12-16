@@ -58,3 +58,38 @@
   .resource .row {margin-left:auto}
 }
 @media(max-width:360px){.quickstats {grid-template-columns:repeat(2,minmax(0,1fr))}.quicklinks {gap:8px}.attr-name,.eq-stat > small:first-child{font-size:13px}}
+
+/* Beta 0.6.2 — mobile skill and saving throw layout */
+.check-table {table-layout:auto; width:100%}
+.check-table td:first-child,.check-table th:first-child {word-break:normal;overflow-wrap:normal;white-space:normal;min-width:120px}
+.check-table td:first-child small {display:block;margin-top:3px}
+.check-table td:nth-child(2) select {max-width:100%;width:100%;min-width:0}
+.check-table td:nth-child(3) input {width:68px;max-width:100%;min-width:0}
+.check-table td:nth-child(4) {color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums}
+@media(max-width:1000px){
+  .check-table-card {overflow:visible;min-width:0}
+  .check-table-card .check-table,.check-table tbody {display:block;width:100%;min-width:0}
+  .check-table thead {position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .check-table tbody {display:grid;gap:12px}
+  .check-table tbody tr {display:grid;grid-template-columns:minmax(0,1fr) 58px 50px;grid-template-areas:'name total roll' 'prof adjust pdf';gap:10px 8px;align-items:center;min-width:0;padding:12px 10px;border:1px solid var(--line);border-radius:10px}
+  .check-table td {display:block;padding:0;border:0;min-width:0;max-width:100%;overflow-wrap:normal;word-break:normal}
+  .check-table td:first-child {grid-area:name;min-width:0;font-size:15px;font-weight:600;line-height:1.35;hyphens:none}
+  .check-table td:first-child small {font-size:12px;font-weight:400;margin-top:3px}
+  .check-table td:nth-child(2) {grid-area:prof}
+  .check-table td:nth-child(3) {grid-area:adjust}
+  .check-table td:nth-child(4) {grid-area:total;font-size:23px;text-align:center;white-space:nowrap}
+  .check-table td:nth-child(5) {grid-area:pdf;text-align:center;align-self:center}
+  .check-table td:nth-child(6) {grid-area:roll}
+  .check-table td[data-label]::before {content:attr(data-label);display:block;font-size:11px;font-weight:400;color:var(--muted);line-height:1.35;margin-bottom:4px;white-space:nowrap}
+  .check-table td:nth-child(2),.check-table td:nth-child(3),.check-table td:nth-child(5) {border-top:1px solid var(--line);padding-top:9px;align-self:stretch}
+  .check-table td:nth-child(2) select,.check-table td:nth-child(3) input {width:100%;max-width:100%;min-width:0;padding:6px;font-size:16px;min-height:44px}
+  .check-table td:nth-child(6) button {width:100%;min-width:44px;min-height:44px;padding:6px;white-space:nowrap}
+  .check-table td:nth-child(2) input[type=checkbox] {width:22px;height:22px;margin:9px 0;min-height:22px}
+  .check-table td:nth-child(4)::before {margin:0}
+}
+@media(max-width:360px){
+  .check-table-card {padding:10px}
+  .check-table tbody tr {padding:10px 8px;column-gap:6px;grid-template-columns:minmax(0,1fr) 54px 48px}
+  .check-table td:first-child {font-size:14px}
+  .check-table td:nth-child(2) select {font-size:14px;padding:5px 2px}
+}
