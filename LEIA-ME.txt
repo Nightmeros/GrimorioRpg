@@ -13,3 +13,5 @@ Beta 0.3: Mais > Subclasses ou Classes > Gerenciar poderes. Selecione o modelo O
 Beta 0.4: Inventário > Equipamentos & modificadores. Valores negativos e positivos, ativação configurável por item e CA com Destreza efetiva opcional. Exporte backup antes de atualizar.
 
 Beta 0.5: Inventário > abrir item > Editar habilidade. Adicione parcelas de dados por tipo, vinculadas ao ataque registrado ou a fórmulas próprias. A migração adiciona o arremesso da Lança Primordial quando ainda não existe; confira o ataque registrado.
+
+Beta 0.6: Inventário > Armaduras > Adicionar Estrela Derretida. Equipe manualmente. O modelo da armadura é público, os dados do personagem não. Na batalha marque dano mágico quando aplicável; registre manualmente magia próxima, tipo e distância. A adaptação padrão é ao primeiro tipo que completar cinco ocorrências consecutivas; reinicialização manual.

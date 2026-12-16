@@ -62,4 +62,4 @@ const scOldUnlock=unlockText;unlockText=function(c,n){let i=classRows().findInde
 
 function scSpellActive(o){if(!o.scOrigin)return true;let i=classRows().findIndex((c,i)=>scKey(c,i)===o.scOrigin),c=scClass(i),d=scSelected(i);return !!(c&&d&&d.name===o.scName&&c.level>=o.scMin);}
 const scOldCast=cast;cast=function(i){if(!scSpellActive(s.spells[i])){notify('Magia de subclasse indisponível no nível ou subclasse atual.');return;}scOldCast(i);};
-tabs.push('Subclasses');openDB();migrate();render();save();
+tabs.push('Subclasses');
