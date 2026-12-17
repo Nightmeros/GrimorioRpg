@@ -93,3 +93,6 @@
   .check-table td:first-child {font-size:14px}
   .check-table td:nth-child(2) select {font-size:14px;padding:5px 2px}
 }
+
+/* Companion sheets: compact, independent and mobile-friendly. */
+.cp-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}.cp-stats .stat{min-width:0;padding:8px}.cp-stats .stat strong{font-size:1.35rem;overflow-wrap:normal}.card:has(.cp-stats) .entry{margin-top:12px}.battleTabs{display:flex;flex-wrap:wrap;gap:6px}.battleTabs button{flex:1 1 auto;min-height:44px}.card h4{margin:14px 0 8px}.card .actions{gap:8px;flex-wrap:wrap}.card .description{overflow-wrap:break-word}.section[hidden],main>[hidden]{display:none!important}

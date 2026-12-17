@@ -21,3 +21,5 @@ Beta 0.6.3: uma adaptação por armadura; edição manual de progresso sem perda
 Beta 0.6.3: perícias e testes de resistência reorganizados em cartões responsivos, sem alteração dos dados salvos.
 
 Beta 0.6.3: faça backup do personagem atual antes do deploy. Envie apenas o conteúdo de site/ para o GitHub. Para o Cassius, importe privado/Cassius_Backup_Nivel_6.json usando Novo personagem; selecione Personagens para trocar. O JSON não deve ser publicado. Revise as notas de importação. O controle de duração em horas é manual; testes contra inimigos são resolvidos na mesa.
+
+Beta 0.6.4: Mais > Companheiros: vários familiares, dragões, pseudodragões e outros, com ficha e ações independentes. Batalha > Companheiros para acesso rápido. Batalha > Visão > Perfis de ataque. Importe privado/Esteros_Backup_Nivel_5.json como Novo personagem. Nenhum companheiro possui estatísticas presumidas; preencha conforme a mesa. Efeitos condicionais e o comando dos companheiros são manuais.
